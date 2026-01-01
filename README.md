@@ -20,7 +20,7 @@ I'm currently focused on improving my skills step by step, writing clean and und
 ## 🛠️ Technologies & Tools
 
 - **Frontend:** HTML, CSS  
-- **Programming:** Python, Java  
+- **Programming:** Python, Java, JavaScript, SQL  
 - **Systems:** Linux, basic server management  
 - **Other:** Git, GitHub, technical documentation
 
