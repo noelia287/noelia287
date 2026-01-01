@@ -7,7 +7,7 @@ I'm currently focused on improving my skills step by step, writing clean and und
 
 ---
 
-## 🧑‍💻 About Me
+## 👩‍💻 About Me
 
 - 🎓 Studying **Web Application Development (DAW)**
 - 💻 Background in **IT systems and technical support**
