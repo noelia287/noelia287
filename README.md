@@ -11,7 +11,7 @@ I'm currently focused on improving my skills step by step, writing clean and und
 
 - 🎓 Studying **Web Application Development (DAW)**
 - 💻 Background in **IT systems and technical support**
-- 🔐 Interested in **cybersecurity and system security**
+- 🔐 Interested in **cybersecurity, web development and system security**
 - 🌱 Constantly learning and improving my skills
 - 🧠 I value clean code, good structure, and clear documentation
 
@@ -26,36 +26,12 @@ I'm currently focused on improving my skills step by step, writing clean and und
 
 ---
 
-## 📂 Featured Projects
-
-Here are some of the projects you can find on my GitHub profile:
-
-- 🌐 **Personal Portfolio Website**  
-  A personal website built with HTML and CSS to showcase my profile and projects.
-
-- 🐍 **Python Scripts**  
-  Small practical scripts focused on automation and problem solving.
-
-- 🔐 **Cybersecurity Basics**  
-  Notes and small labs related to cybersecurity fundamentals and best practices.
-
-*(More projects coming as I continue learning and building.)*
-
----
-
 ## 📈 What I'm Working On
 
 - Improving my frontend skills
 - Creating more structured and useful projects
 - Learning more about cybersecurity concepts and tools
 - Preparing for my future career in the IT sector
-
----
-
-## 📫 Contact
-
-- 📧 Email: your.email@example.com  
-- 💼 GitHub: https://github.com/yourusername  
 
 ---
 
