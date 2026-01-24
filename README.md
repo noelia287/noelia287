@@ -1,4 +1,4 @@
-Hi, I'm Noèlia 👋
+# Hi, I'm Noèlia 👋
 
 I'm a student of Web Application Development (DAW) with a background in microcomputer systems and networks.  
 I'm especially interested in web development and cybersecurity, and I enjoy learning by building practical projects.
